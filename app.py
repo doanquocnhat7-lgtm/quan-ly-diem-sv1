@@ -1,7 +1,6 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# 1. Khởi tạo dữ liệu bảng điểm
 tieude = ["Họ tên", "Chuyên cần", "Giữa kỳ", "Cuối kỳ"]
 
 sv1 = ["Khang", 8.0, 8.5, 8.0]
@@ -21,7 +20,6 @@ df = pd.DataFrame(ds, columns=tieude)
 print("Bảng điểm ban đầu:")
 print(df)
 
-# 2. Tính điểm tổng kết
 ds_tong_ket = []
 
 for sv in ds:
@@ -37,7 +35,6 @@ df["Tong_ket"] = ds_tong_ket
 print("\nBảng điểm sau khi tính tổng kết:")
 print(df)
 
-# 3. Xếp loại sinh viên
 ds_xep_loai = []
 
 for diem in ds_tong_ket:
@@ -56,7 +53,6 @@ df["Xep_loai"] = ds_xep_loai
 print("\nBảng điểm sau khi xếp loại:")
 print(df)
 
-# 4. Thống kê kết quả lớp học
 tong_diem_lop = 0
 so_sv_dat = 0
 
@@ -91,7 +87,6 @@ print(f"Sinh viên cao điểm nhất: {ten_cao_nhat} ({diem_cao_nhat} điểm)"
 print(f"Sinh viên thấp điểm nhất: {ten_thap_nhat} ({diem_thap_nhat} điểm)")
 print(f"Số sinh viên đạt (điểm >= 5): {so_sv_dat}/{len(ds)}")
 
-# 5. Vẽ biểu đồ điểm tổng kết
 ds_ten = []
 for sv in ds:
     ds_ten.append(sv[0])
@@ -112,6 +107,5 @@ for i in range(len(ds_ten)):
 plt.tight_layout()
 plt.show()
 
-# 6. Thông tin người thực hiện
 print("\n" + "-" * 55)
 print("Người thực hiện: Đoàn Quốc Nhật - MSSV: 051208002858")
